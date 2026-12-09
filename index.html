@@ -3,209 +3,239 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZELVIA | Fashion That Speaks</title>
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
-    <link rel="stylesheet" href="css/style.css">
 
-<script src="js/script.js" defer></script>
+    <title>ZELIVA - Style That Speaks</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- HEADER -->
-    <header>
-        <h1 class="logo">ZELVIA</h1>
+<!-- 1. NAVIGATION -->
+<header class="navbar">
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#products">Collection</a>
-            <a href="#pricing">Pricing</a>
-            <a href="#contact">Contact</a>
-        </nav>
+    <a href="#home" class="logo">👗 ZELIVA</a>
 
-        <div class="header-buttons">
-            <button id="cartBtn">Cart (0)</button>
-            <button id="themeBtn">Dark Mode</button>
-        </div>
-    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#find-us">Find Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-    <!-- HOME SECTION -->
-    <section class="hero" id="home">
+    <button class="cart-btn" onclick="showCart()">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </button>
 
-        <div class="hero-content">
-            <p id="greeting">Welcome to ZELVIA</p>
+</header>
 
-            <h2>Fashion That Speaks</h2>
 
-            <p>
-                Discover beautiful outfits that combine
-                traditional elegance with modern style.
-            </p>
+<!-- 2. HERO SECTION -->
+<section id="home" class="hero">
 
-            <a href="#products" class="btn">Explore Collection</a>
-        </div>
+    <div class="hero-content">
 
-        <img src="images/fashion.jpg" alt="Zelvia fashion collection">
+        <h3 id="greeting">Welcome to ZELIVA!</h3>
 
-    </section>
+        <h1>Discover Your Fashion Style</h1>
 
-    <!-- ABOUT SECTION -->
-    <section id="about">
+        <p>Style That Speaks.</p>
 
-        <h2>About ZELVIA</h2>
+        <a href="#products" class="shop-btn">
+            Shop Now →
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="images/fashion.jpg" alt="Zeliva Fashion">
+    </div>
+
+</section>
+
+
+<!-- 3. ABOUT SECTION -->
+<section id="about" class="about section">
+
+    <div>
+        <h2>About Our Story</h2>
 
         <p>
-            ZELVIA is a fashion brand created for women
-            who love elegance, comfort and style.
-            We bring traditional and modern fashion together.
+            Welcome to ZELIVA! We offer beautiful,
+            stylish and affordable fashion collections
+            for every occasion.
         </p>
 
         <h3>Why Choose Us?</h3>
 
         <ul>
-            <li>Trendy clothing collections</li>
             <li>Affordable prices</li>
-            <li>Comfortable and quality fabrics</li>
-            <li>Traditional and modern designs</li>
+            <li>Quality products</li>
+            <li>Latest designs</li>
+            <li>Customer satisfaction</li>
         </ul>
+    </div>
 
-        <h3>How It Works</h3>
+    <div>
+        <h3>How It Works?</h3>
 
         <ol>
-            <li>Explore our collection.</li>
-            <li>Select your favourite outfit.</li>
-            <li>Add the product to your cart.</li>
-            <li>Contact us for your order.</li>
+            <li>Select your favourite product.</li>
+            <li>Add it to your cart.</li>
+            <li>Contact us to place your order.</li>
         </ol>
+    </div>
 
-    </section>
+</section>
 
-    <!-- PRODUCTS SECTION -->
-    <section id="products">
 
-        <h2>Our Collection</h2>
+<!-- 4. PRODUCTS SECTION -->
+<section id="products" class="section products">
 
-        <p>Explore our latest fashion collections.</p>
+    <h2>Our Products</h2>
 
-        <div id="productContainer"></div>
+    <p>Explore Our Latest Collection</p>
 
-    </section>
+    <div id="product-container" class="product-container">
+        <!-- Products are added using JavaScript -->
+    </div>
 
-    <!-- PRICING SECTION -->
-    <section id="pricing">
+</section>
 
-        <h2>Product Pricing</h2>
 
-        <table>
+<!-- 5. PRICING SECTION -->
+<section id="pricing" class="section pricing">
 
-            <caption>ZELVIA Collection Prices</caption>
+    <h2>Pricing Plans</h2>
 
+    <table>
+
+        <caption>Our Fashion Collection Prices</caption>
+
+        <thead>
             <tr>
                 <th>Product</th>
-                <th>Category</th>
                 <th>Price</th>
             </tr>
+        </thead>
 
+        <tbody>
             <tr>
-                <td>Elegant Kurti</td>
-                <td>Traditional</td>
-                <td>₹799</td>
+                <td>Dresses</td>
+                <td>₹699 - ₹999</td>
             </tr>
 
             <tr>
-                <td>Designer Saree</td>
-                <td>Traditional</td>
-                <td>₹1499</td>
+                <td>Tops</td>
+                <td>₹499 - ₹699</td>
             </tr>
 
             <tr>
-                <td>Western Dress</td>
-                <td>Western</td>
-                <td>₹999</td>
+                <td>Traditional Wear</td>
+                <td>₹799 - ₹1,499</td>
             </tr>
+        </tbody>
 
-            <tr>
-                <td>Maxi Dress</td>
-                <td>Western</td>
-                <td>₹1199</td>
-            </tr>
+    </table>
 
-        </table>
+</section>
 
-    </section>
 
-    <!-- VIDEO SECTION -->
-    <section id="video">
+<!-- 6. FIND US SECTION -->
+<section id="find-us" class="section find-us">
 
-        <h2>Fashion Inspiration</h2>
+    <h2>Find Us</h2>
 
-        <iframe
-            src="https://www.youtube.com/embed/aqz-KE-bpKQ"
-            title="Fashion video"
-            allowfullscreen>
-        </iframe>
+    <p>Visit ZELIVA and explore our fashion collections.</p>
 
-    </section>
+    <iframe
+        src="https://www.google.com/maps?q=India&output=embed"
+        title="ZELIVA Location Map"
+        loading="lazy">
+    </iframe>
 
-    <!-- MAP SECTION -->
-    <section id="map">
+</section>
 
-        <h2>Find Us</h2>
 
-        <iframe
-            src="https://maps.google.com/maps?q=Nuzvid&t=&z=13&ie=UTF8&iwloc=&output=embed"
-            title="Location map">
-        </iframe>
+<!-- 7. CONTACT SECTION -->
+<section id="contact" class="section contact">
 
-    </section>
+    <h2>Contact / Order Enquiry</h2>
 
-    <!-- CONTACT SECTION -->
-    <section id="contact">
+    <form id="contact-form">
 
-        <h2>Contact Us</h2>
+        <label for="name">Name *</label>
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter your name"
+            required
+            minlength="2">
 
-        <form id="contactForm">
+        <label for="email">Email *</label>
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required>
 
-            <label for="name">Your Name</label>
-            <input type="text" id="name" placeholder="Enter your name">
+        <label for="message">Message *</label>
+        <textarea
+            id="message"
+            placeholder="Your message..."
+            required
+            minlength="5"></textarea>
 
-            <label for="email">Email Address</label>
-            <input type="email" id="email" placeholder="Enter your email">
+        <button type="submit">Submit</button>
 
-            <label for="message">Your Message</label>
-            <textarea id="message" placeholder="Write your message"></textarea>
+    </form>
 
-            <button type="submit">Submit</button>
+    <div class="social-links">
 
-            <p id="formMessage"></p>
+        <h3>Follow Us</h3>
 
-        </form>
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
 
-        <p>
-            Email:
-            <a href="mailto:zelvia@example.com">Contact ZELVIA</a>
-        </p>
+        <a href="https://www.facebook.com/" target="_blank">Facebook</a>
 
-        <p>
-            <a href="https://www.instagram.com/">Instagram</a>
-            |
-            <a href="https://www.facebook.com/">Facebook</a>
-        </p>
+        <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
 
-    </section>
+    </div>
 
-    <!-- FOOTER -->
-    <footer>
+    <p>
+        Email:
+        <a href="mailto:zeliva@example.com">
+            Contact ZELIVA
+        </a>
+    </p>
 
-        <p>© <span id="year"></span> ZELVIA. All Rights Reserved.</p>
+</section>
 
-        <a href="#home">Back to Top</a>
 
-    </footer>
+<!-- FOOTER -->
+<footer>
 
-    <button id="backToTop">↑</button>
+    <h2>👗 ZELIVA</h2>
+
+    <p>Style That Speaks.</p>
+
+    <p>
+        © <span id="year"></span> ZELIVA.
+        All rights reserved.
+    </p>
+
+</footer>
+
+
+<!-- BACK TO TOP BUTTON -->
+<button id="top-button" onclick="backToTop()">
+    ↑
+</button>
+
+
+<script src="script.js"></script>
 
 </body>
 </html>

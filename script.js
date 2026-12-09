@@ -1,160 +1,198 @@
-// 1. DISPLAY GREETING
-let greeting = document.getElementById("greeting");
-let hour = new Date().getHours();
+// 1. GREETING BASED ON TIME
+
+const greeting = document.getElementById("greeting");
+const hour = new Date().getHours();
 
 if (hour < 12) {
-    greeting.textContent = "Good Morning! Welcome to ZELVIA";
-} else if (hour < 17) {
-    greeting.textContent = "Good Afternoon! Welcome to ZELVIA";
-} else {
-    greeting.textContent = "Good Evening! Welcome to ZELVIA";
+    greeting.innerText = "Good Morning! Welcome to ZELIVA";
+}
+else if (hour < 17) {
+    greeting.innerText = "Good Afternoon! Welcome to ZELIVA";
+}
+else {
+    greeting.innerText = "Good Evening! Welcome to ZELIVA";
 }
 
 
-// 2. DISPLAY CURRENT YEAR
-document.getElementById("year").textContent =
-    new Date().getFullYear();
+// 2. PRODUCTS USING JAVASCRIPT LOOP
 
-
-// 3. CREATE PRODUCT COLLECTION
-let products = [
+const products = [
     {
-        name: "Traditional Kurti",
+        name: "White Dress",
+        description: "Elegant Collection",
         price: 799,
         image: "images/dress1.jpg"
     },
     {
-        name: "Elegant Saree",
-        price: 1499,
+        name: "White Top",
+        description: "Classic Design",
+        price: 499,
         image: "images/dress2.jpg"
     },
     {
-        name: "Anarkali Dress",
-        price: 1299,
+        name: "Blue Dress",
+        description: "Beautiful Style",
+        price: 699,
         image: "images/dress3.jpg"
     },
     {
-        name: "Designer Lehenga",
-        price: 1999,
+        name: "Black Outfit",
+        description: "Modern Collection",
+        price: 899,
         image: "images/dress4.jpg"
     },
     {
-        name: "Western Maxi Dress",
-        price: 1199,
+        name: "Blue Frock",
+        description: "Party Wear",
+        price: 749,
         image: "images/dress5.jpg"
     },
     {
-        name: "Modern Casual Dress",
+        name: "Black Fashion",
+        description: "Trendy Design",
         price: 999,
         image: "images/dress6.jpg"
     }
 ];
 
-let productContainer =
-    document.getElementById("productContainer");
-
-let cartCount = 0;
+const productContainer =
+    document.getElementById("product-container");
 
 products.forEach(function(product) {
 
-    let card = document.createElement("div");
+    const card = document.createElement("div");
 
     card.className = "product-card";
 
-    card.innerHTML = `
-        <img src="${product.image}" alt="${product.name}">
-        <h3>${product.name}</h3>
-        <p>Price: ₹${product.price}</p>
-        <button class="add-cart-btn">Add to Cart</button>
-    `;
+    const image = document.createElement("img");
+    image.src = product.image;
+    image.alt = product.name;
 
-    let cartButton = card.querySelector("button");
+    const name = document.createElement("h3");
+    name.textContent = product.name;
 
-    cartButton.addEventListener("click", function() {
-        cartCount++;
+    const description = document.createElement("p");
+    description.textContent = product.description;
 
-        document.getElementById("cartBtn").textContent =
-            "Cart (" + cartCount + ")";
+    const price = document.createElement("h4");
+    price.textContent = "₹" + product.price;
 
-        alert(product.name + " added to cart!");
+    const button = document.createElement("button");
+    button.textContent = "Add to Cart";
+
+    button.addEventListener("click", function() {
+        addToCart(product.name, product.price);
     });
+
+    card.append(image, name, description, price, button);
 
     productContainer.appendChild(card);
 
 });
 
 
-// 4. DARK MODE
-let themeButton = document.getElementById("themeBtn");
+// 3. SHOPPING CART
 
-themeButton.addEventListener("click", function() {
+let cart = [];
 
-    document.body.classList.toggle("dark");
+function addToCart(name, price) {
 
-    if (document.body.classList.contains("dark")) {
-        themeButton.textContent = "Light Mode";
-    } else {
-        themeButton.textContent = "Dark Mode";
+    cart.push({
+        name: name,
+        price: price
+    });
+
+    document.getElementById("cart-count").innerText =
+        cart.length;
+
+    alert(name + " added to your cart!");
+}
+
+
+// SHOW CART
+
+function showCart() {
+
+    if (cart.length === 0) {
+        alert("Your cart is empty!");
+        return;
     }
 
-});
+    let message = "ZELIVA SHOPPING CART\n\n";
+    let total = 0;
+
+    cart.forEach(function(item, index) {
+
+        message += (index + 1) + ". " +
+            item.name + " - ₹" + item.price + "\n";
+
+        total += item.price;
+
+    });
+
+    message += "\nTotal Amount: ₹" + total;
+
+    alert(message);
+}
 
 
-// 5. CONTACT FORM VALIDATION
-let contactForm = document.getElementById("contactForm");
+// 4. CONTACT FORM VALIDATION
+
+const contactForm =
+    document.getElementById("contact-form");
 
 contactForm.addEventListener("submit", function(event) {
 
     event.preventDefault();
 
-    let name = document.getElementById("name").value.trim();
-    let email = document.getElementById("email").value.trim();
-    let message = document.getElementById("message").value.trim();
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
 
-    let formMessage = document.getElementById("formMessage");
-
-    if (name.length < 3) {
-        formMessage.textContent =
-            "Name must contain at least 3 characters.";
+    if (name.length < 2) {
+        alert("Please enter a valid name.");
         return;
     }
 
-    if (!email.includes("@") || !email.includes(".")) {
-        formMessage.textContent =
-            "Please enter a valid email address.";
+    if (message.length < 5) {
+        alert("Please enter a longer message.");
         return;
     }
 
-    if (message.length < 10) {
-        formMessage.textContent =
-            "Message must contain at least 10 characters.";
-        return;
-    }
-
-    formMessage.textContent =
-        "Thank you! Your message has been submitted.";
+    alert("Thank you " + name +
+        "! Your enquiry has been received.");
 
     contactForm.reset();
 
 });
 
 
-// 6. BACK TO TOP BUTTON
-let backToTop = document.getElementById("backToTop");
+// 5. BACK TO TOP BUTTON AFTER 300PX
+
+const topButton = document.getElementById("top-button");
 
 window.addEventListener("scroll", function() {
 
     if (window.scrollY > 300) {
-        backToTop.style.display = "block";
-    } else {
-        backToTop.style.display = "none";
+        topButton.style.display = "block";
+    }
+    else {
+        topButton.style.display = "none";
     }
 
 });
 
-backToTop.addEventListener("click", function() {
+function backToTop() {
+
     window.scrollTo({
         top: 0,
         behavior: "smooth"
     });
-});
+
+}
+
+
+// 6. AUTOMATIC CURRENT YEAR
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
