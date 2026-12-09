@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZELVIA | Fashion That Speaks</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <link rel="stylesheet" href="css/style.css">
+
+<script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1 class="logo">ZELVIA</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#products">Collection</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-buttons">
+            <button id="cartBtn">Cart (0)</button>
+            <button id="themeBtn">Dark Mode</button>
+        </div>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p id="greeting">Welcome to ZELVIA</p>
+
+            <h2>Fashion That Speaks</h2>
+
+            <p>
+                Discover beautiful outfits that combine
+                traditional elegance with modern style.
+            </p>
+
+            <a href="#products" class="btn">Explore Collection</a>
+        </div>
+
+        <img src="images/fashion.jpg" alt="Zelvia fashion collection">
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+
+        <h2>About ZELVIA</h2>
+
+        <p>
+            ZELVIA is a fashion brand created for women
+            who love elegance, comfort and style.
+            We bring traditional and modern fashion together.
+        </p>
+
+        <h3>Why Choose Us?</h3>
+
+        <ul>
+            <li>Trendy clothing collections</li>
+            <li>Affordable prices</li>
+            <li>Comfortable and quality fabrics</li>
+            <li>Traditional and modern designs</li>
+        </ul>
+
+        <h3>How It Works</h3>
+
+        <ol>
+            <li>Explore our collection.</li>
+            <li>Select your favourite outfit.</li>
+            <li>Add the product to your cart.</li>
+            <li>Contact us for your order.</li>
+        </ol>
+
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products">
+
+        <h2>Our Collection</h2>
+
+        <p>Explore our latest fashion collections.</p>
+
+        <div id="productContainer"></div>
+
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing">
+
+        <h2>Product Pricing</h2>
+
+        <table>
+
+            <caption>ZELVIA Collection Prices</caption>
+
+            <tr>
+                <th>Product</th>
+                <th>Category</th>
+                <th>Price</th>
+            </tr>
+
+            <tr>
+                <td>Elegant Kurti</td>
+                <td>Traditional</td>
+                <td>₹799</td>
+            </tr>
+
+            <tr>
+                <td>Designer Saree</td>
+                <td>Traditional</td>
+                <td>₹1499</td>
+            </tr>
+
+            <tr>
+                <td>Western Dress</td>
+                <td>Western</td>
+                <td>₹999</td>
+            </tr>
+
+            <tr>
+                <td>Maxi Dress</td>
+                <td>Western</td>
+                <td>₹1199</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!-- VIDEO SECTION -->
+    <section id="video">
+
+        <h2>Fashion Inspiration</h2>
+
+        <iframe
+            src="https://www.youtube.com/embed/aqz-KE-bpKQ"
+            title="Fashion video"
+            allowfullscreen>
+        </iframe>
+
+    </section>
+
+    <!-- MAP SECTION -->
+    <section id="map">
+
+        <h2>Find Us</h2>
+
+        <iframe
+            src="https://maps.google.com/maps?q=Nuzvid&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            title="Location map">
+        </iframe>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <label for="message">Your Message</label>
+            <textarea id="message" placeholder="Write your message"></textarea>
+
+            <button type="submit">Submit</button>
+
+            <p id="formMessage"></p>
+
+        </form>
+
+        <p>
+            Email:
+            <a href="mailto:zelvia@example.com">Contact ZELVIA</a>
+        </p>
+
+        <p>
+            <a href="https://www.instagram.com/">Instagram</a>
+            |
+            <a href="https://www.facebook.com/">Facebook</a>
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© <span id="year"></span> ZELVIA. All Rights Reserved.</p>
+
+        <a href="#home">Back to Top</a>
+
+    </footer>
+
+    <button id="backToTop">↑</button>
+
+</body>
+</html>
