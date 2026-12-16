@@ -357,3 +357,98 @@ footer h2 {
         gap: 12px;
     }
 }
+.video-section {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #FFF1F2;
+}
+
+.video-section h2 {
+    font-size: 32px;
+    color: #881337;
+    margin-bottom: 15px;
+}
+
+.video-section p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.video-container {
+    max-width: 750px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.video-container iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .video-section h2 {
+        font-size: 24px;
+    }
+}
+
+/* DOWNLOADED VIDEO DESIGN */
+
+.video-section {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #FFF1F2;
+}
+
+.video-section h2 {
+    color: #881337;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.video-section p {
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.video-container {
+    max-width: 500px;
+    width: 100%;
+    margin: auto;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.video-container video {
+    width: 100%;
+    display: block;
+    height: auto;
+    border-radius: 15px;
+}
+
+/* ZELIVA PROMOTIONAL AUDIO */
+
+.audio-section {
+    text-align: center;
+    padding: 50px 20px;
+    background: #FFF1F2;
+}
+
+.audio-section h2 {
+    color: #881337;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.audio-section p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.audio-section audio {
+    width: 90%;
+    max-width: 450px;
+}
